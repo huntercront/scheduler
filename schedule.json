@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:26:00.412Z",
+  "updatedAt": "2026-12-23T10:10:37.022Z",
   "source": "https://tvermedcollege.gitverse.site/tmk_schedule/",
   "weeks": [
     "Неделя I",
@@ -1523,7 +1523,7 @@
               },
               "Среда": {
                 "subject": "Химия",
-                "room": "",
+                "room": "510",
                 "teacher": "Шкитова В.Р."
               },
               "Четверг": {
@@ -22007,7 +22007,7 @@
           },
           "Среда": {
             "subject": "Химия",
-            "room": "",
+            "room": "510",
             "teacher": "Шкитова В.Р."
           },
           "Четверг": {
